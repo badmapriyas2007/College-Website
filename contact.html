@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Starlight College</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Newsreader:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="seal">A</span>
+      <span>
+        <span class="brand-name">Starlight College</span>
+        <span class="brand-est">Est. 1871 · Deerfield Valley, MA</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    <nav class="primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="admissions.html#apply" class="nav-cta">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h1>Reach the right office the first time.</h1>
+  </div>
+</div>
+
+<section>
+  <div class="container split">
+    <div>
+      <span class="eyebrow">Send a Message</span>
+      <h2 style="font-size:1.7rem; margin-bottom:20px;">General inquiries</h2>
+      <form id="contact-form">
+        <div class="field"><label for="c-name">Full name</label><input id="c-name" type="text" required></div>
+        <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" required></div>
+        <div class="field">
+          <label for="c-topic">This message is about</label>
+          <select id="c-topic">
+            <option>Admissions</option>
+            <option>Financial Aid</option>
+            <option>Academics</option>
+            <option>Campus Visit</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" required></textarea></div>
+        <button type="submit" class="btn btn-primary" style="border:none; cursor:pointer;">Send Message</button>
+        <p id="form-status" style="margin-top:16px; font-size:.9rem; color:var(--ink-70);"></p>
+      </form>
+    </div>
+
+    <div>
+      <span class="eyebrow">Direct Lines</span>
+      <div class="card" style="margin-bottom:16px;">
+        <h4 style="font-size:1.05rem;">Admissions Office</h4>
+        <p style="margin:6px 0; color:var(--ink-70); font-size:.94rem;">admissions@ashfield.edu<br>(413) 555-0142</p>
+      </div>
+      <div class="card" style="margin-bottom:16px;">
+        <h4 style="font-size:1.05rem;">Financial Aid Office</h4>
+        <p style="margin:6px 0; color:var(--ink-70); font-size:.94rem;">finaid@ashfield.edu<br>(413) 555-0157</p>
+      </div>
+      <div class="card" style="margin-bottom:16px;">
+        <h4 style="font-size:1.05rem;">Registrar</h4>
+        <p style="margin:6px 0; color:var(--ink-70); font-size:.94rem;">registrar@ashfield.edu<br>(413) 555-0163</p>
+      </div>
+      <div class="card" id="visit">
+        <h4 style="font-size:1.05rem;">Plan a Visit</h4>
+        <p style="margin:6px 0; color:var(--ink-70); font-size:.94rem;">Campus tours run weekdays at 10am and 2pm, and Saturdays at 11am, during the academic year. Information sessions precede each tour by thirty minutes in the Admissions House.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section style="padding-top:56px;">
+  <div class="container">
+    <span class="eyebrow">Find Us</span>
+    <h2 style="font-size:1.6rem; margin-bottom:16px;">14 College Row, Starlight, MA 01330</h2>
+    <p class="lede" style="margin-bottom:24px;">Two hours west of Boston, ninety minutes north of Hartford. The nearest regional airport is Bradley International (BDL), with a shuttle available for admitted-student visit days.</p>
+    <div class="card" style="height:280px; display:flex; align-items:center; justify-content:center; color:var(--ink-70); font-family:'IBM Plex Mono',monospace; font-size:.8rem; letter-spacing:.05em;">
+      MAP — 14 College Row, Ashfield, MA 01330
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>
+      <span class="brand-name" style="color:#fff;">Starlight College</span>
+      <p style="margin-top:10px; max-width:32ch; font-size:.9rem;">14 College Row, Ashfield, MA 01330. A residential liberal arts and sciences college founded in 1871.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+    </div>
+    <div>
+      <h5>Connect</h5>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html#visit">Visit Campus</a>
+    </div>
+    <div>
+      <h5>Info</h5>
+      <a href="admissions.html#aid">Financial Aid</a>
+      <a href="academics.html">Course Catalog</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2027 Starlight College</span>
+    <span>Starlight, Massachusetts</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

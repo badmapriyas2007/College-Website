@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admissions — Starlight College</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Newsreader:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="seal">A</span>
+      <span>
+        <span class="brand-name">Starlight College</span>
+        <span class="brand-est">Est. 1871 · Deerfield Valley, MA</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    <nav class="primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html" class="active">Admissions</a>
+      <a href="contact.html">Contact</a>
+      <a href="admissions.html#apply" class="nav-cta">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="container" style="display:flex; justify-content:space-between; align-items:flex-end; gap:30px; flex-wrap:wrap;">
+    <div>
+      <span class="eyebrow">Admissions</span>
+      <h1 style="max-width:22ch;">Test-optional. Need fully met. Applications open September 1.</h1>
+    </div>
+    <div class="stamp">Fall 2027<br>Cycle Open</div>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <span class="eyebrow">Key Dates</span>
+    <div class="grid-3 reveal">
+      <div><div class="num">Sep 1</div><h4>Application opens</h4><p>The Common Application and Ashfield's own supplement become available.</p></div>
+      <div><div class="num">Nov 15</div><h4>Early Decision deadline</h4><p>Binding. Decisions released by mid-December.</p></div>
+      <div><div class="num">Jan 15</div><h4>Regular Decision deadline</h4><p>Decisions released by April 1; reply-by date May 1.</p></div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section>
+  <div class="container split">
+    <div>
+      <span class="eyebrow">Requirements</span>
+      <h2 style="font-size:1.7rem;">What we ask for</h2>
+      <table class="catalog">
+        <tr><td class="code">01</td><td>Common Application + Ashfield supplement</td></tr>
+        <tr><td class="code">02</td><td>Official high school transcript</td></tr>
+        <tr><td class="code">03</td><td>Two teacher recommendations</td></tr>
+        <tr><td class="code">04</td><td>One counselor recommendation</td></tr>
+        <tr><td class="code">05</td><td>Standardized test scores (optional)</td></tr>
+        <tr><td class="code">06</td><td>$0 application fee — no fee waiver needed</td></tr>
+      </table>
+    </div>
+    <div id="aid">
+      <span class="eyebrow">Financial Aid</span>
+      <h2 style="font-size:1.7rem;">How aid works here</h2>
+      <p>Starlight meets 100% of every admitted student's demonstrated financial need, and standard aid packages contain no loans — need is met through grants and campus work-study. Admission is need-blind for all applicants.</p>
+      <p>To apply for aid, submit the CSS Profile and FAFSA by the relevant application deadline. Aid decisions are mailed alongside admission decisions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="apply">
+  <div class="container">
+    <span class="eyebrow">Start Your Application</span>
+    <h2 style="max-width:22ch; font-size:clamp(1.7rem,3vw,2.2rem);">Tell us where to send more information.</h2>
+    <p class="lede" style="margin-bottom:30px;">This isn't the full application — it opens the Common Application portal and adds you to Ashfield's mailing list for deadlines and events.</p>
+    <form id="apply-form" style="max-width:520px;">
+      <div class="field"><label for="a-name">Full name</label><input id="a-name" type="text" required></div>
+      <div class="field"><label for="a-email">Email</label><input id="a-email" type="email" required></div>
+      <div class="field"><label for="a-grad">Expected graduation year</label><input id="a-grad" type="text" placeholder="2027"></div>
+      <button type="submit" class="btn btn-primary" style="border:none; cursor:pointer;">Request Application Info</button>
+      <p id="apply-status" style="margin-top:16px; font-size:.9rem; color:rgba(241,239,233,.8);"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>
+      <span class="brand-name" style="color:#fff;">Starlight College</span>
+      <p style="margin-top:10px; max-width:32ch; font-size:.9rem;">14 College Row, Ashfield, MA 01330. A residential liberal arts and sciences college founded in 1871.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+    </div>
+    <div>
+      <h5>Connect</h5>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html#visit">Visit Campus</a>
+    </div>
+    <div>
+      <h5>Info</h5>
+      <a href="admissions.html#aid">Financial Aid</a>
+      <a href="academics.html">Course Catalog</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2027 Starlight College</span>
+    <span>Starlight, Massachusetts</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  document.getElementById('apply-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('apply-status').textContent = "Thanks — check your inbox for a link to the Common Application and Ashfield's supplement.";
+    this.reset();
+  });
+</script>
+</body>
+</html>
